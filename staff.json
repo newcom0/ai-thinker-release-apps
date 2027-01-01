@@ -1,14 +1,14 @@
 {
     "release":  {
                     "package":  "iq.office.app",
-                    "versionCode":  6102,
-                    "versionName":  "0.61.2",
+                    "versionCode":  6103,
+                    "versionName":  "0.61.3",
                     "minSdk":  26,
-                    "notes":  "• يبحث التطبيق عن الإصدار الجديد فور كل فتح، وكل خمس دقائق ما دام مفتوحاً، بعد أن كان يبحث مرة في الساعة.\n• يظهر التحديث أيضاً قبل ربط الهاتف بالبوابة وأثناء انتظار الموافقة.",
+                    "notes":  "• نافذة التحديث بتصميم جديد: تعرض نسختك والنسخة الجديدة وما الجديد فيها.\n• يصل خبر الإصدار الجديد أسرع: فور فتح التطبيق، وكل دقيقة ما دام مفتوحاً.\n• إصلاح: كان التحديث لا يظهر أحياناً إذا تُرك التطبيق قبل تسجيل الدخول أو عند انقطاع الشبكة.",
                     "bytes":  38111282,
-                    "sha256":  "9cf876c00e2d252de6290eab400c2770978ff0c3fd54fe9232a15afad0d51a7e",
+                    "sha256":  "d4e52a37f14792d62e7ebb528a6786254bc2783c1203fb03b740bc193d75732b",
                     "signer":  "a84624c2e5ef0eb21360711dfbfe5710b4be874ef20668f53ed5779fdb57d9b2",
-                    "url":  "https://raw.githubusercontent.com/newcom0/ai-thinker-release-apps/refs/tags/staff-v0.61.2/staff-app-0.61.2.apk",
+                    "url":  "https://raw.githubusercontent.com/newcom0/ai-thinker-release-apps/refs/tags/staff-v0.61.3/staff-app-0.61.3.apk",
                     "requiredCode":  null
                 }
 }
