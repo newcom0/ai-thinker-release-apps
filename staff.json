@@ -1,14 +1,14 @@
 {
     "release":  {
                     "package":  "iq.office.app",
-                    "versionCode":  6100,
-                    "versionName":  "0.61.0",
+                    "versionCode":  6101,
+                    "versionName":  "0.61.1",
                     "minSdk":  26,
-                    "notes":  "• الكتابة بالصوت: تظهر كلماتك في الخانة وأنت تتحدث، ويكتبها هاتفك نفسه حتى دون اتصال.\n• إذا تعذّر ذلك على هاتفك، كتبها خادم المكتب بعد أن تنتهي كما كان.\n• يمكنك إيقافها أو تشغيلها من «الإعدادات»، «الكتابة بالصوت».\n• يبحث التطبيق عن الإصدارات الجديدة وينزّلها بعد موافقتك.",
+                    "notes":  "• «هذا الجهاز» في الإعدادات بشكل جديد أوضح: اسم جهازك ورمزه في الأعلى، وتحتهما الإصدار وعنوان البوابة وفحص الجاهزية والتراخيص.\n• تضغط سطر الإصدار ليبحث التطبيق عن تحديث، وتظهر النتيجة في السطر نفسه.",
                     "bytes":  38111282,
-                    "sha256":  "f959cf56dd097772bba1be2843d3db2b109cca32474fb1855ff95d1a610da5e2",
+                    "sha256":  "87cbed886cd49a32bf68f52d5bd92bd69606e81d3f9bec4324966c181026cea6",
                     "signer":  "a84624c2e5ef0eb21360711dfbfe5710b4be874ef20668f53ed5779fdb57d9b2",
-                    "url":  "https://raw.githubusercontent.com/newcom0/ai-thinker-release-apps/refs/tags/staff-v0.61.0/staff-app-0.61.0.apk",
+                    "url":  "https://raw.githubusercontent.com/newcom0/ai-thinker-release-apps/refs/tags/staff-v0.61.1/staff-app-0.61.1.apk",
                     "requiredCode":  null
                 }
 }
