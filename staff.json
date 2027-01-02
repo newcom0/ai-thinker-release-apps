@@ -1,14 +1,14 @@
 {
     "release":  {
                     "package":  "iq.office.app",
-                    "versionCode":  6400,
-                    "versionName":  "0.64.0",
+                    "versionCode":  6500,
+                    "versionName":  "0.65.0",
                     "minSdk":  26,
-                    "notes":  "• إذا كان هاتفك بطيئاً في كتابة ما تقوله بصوتك، كتبه خادم المكتب بدلاً منه من نفسه، فلا تنتظر.\n• يُكتب ما تقوله للمساعد على هاتفك نفسه كما كان، ويمكنك إيقاف ذلك من الإعدادات: «الكتابة بالصوت».",
-                    "bytes":  38127654,
-                    "sha256":  "afa62a1bcd53aeb349027b6c64e36fae15b3cc9347803f1fd5850e124bce0ba6",
+                    "notes":  "• تظهر كلمات جواب المساعد على الزر الدائري فور وصولها، قبل أن يبدأ الصوت.\n• أُصلح توقف التطبيق أحياناً بعد إعادة تشغيل الهاتف أو تحديث التطبيق.\n• تكتب للمساعد «افتح صفحة المهام» فتُفتح مباشرة، بعد أن يُحدَّث خادم المكتب.",
+                    "bytes":  38127670,
+                    "sha256":  "f1254a7630c2dc84e9f53aa0fb4e6841170d94dcbea954dd1d52f5580dea230c",
                     "signer":  "a84624c2e5ef0eb21360711dfbfe5710b4be874ef20668f53ed5779fdb57d9b2",
-                    "url":  "https://raw.githubusercontent.com/newcom0/ai-thinker-release-apps/refs/tags/staff-v0.64.0/staff-app-0.64.0.apk",
+                    "url":  "https://raw.githubusercontent.com/newcom0/ai-thinker-release-apps/refs/tags/staff-v0.65.0/staff-app-0.65.0.apk",
                     "requiredCode":  null
                 }
 }
