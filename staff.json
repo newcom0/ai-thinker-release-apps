@@ -1,14 +1,14 @@
 {
     "release":  {
                     "package":  "iq.office.app",
-                    "versionCode":  6500,
-                    "versionName":  "0.65.0",
+                    "versionCode":  6501,
+                    "versionName":  "0.65.1",
                     "minSdk":  26,
-                    "notes":  "• تظهر كلمات جواب المساعد على الزر الدائري فور وصولها، قبل أن يبدأ الصوت.\n• أُصلح توقف التطبيق أحياناً بعد إعادة تشغيل الهاتف أو تحديث التطبيق.\n• تكتب للمساعد «افتح صفحة المهام» فتُفتح مباشرة، بعد أن يُحدَّث خادم المكتب.",
-                    "bytes":  38127670,
-                    "sha256":  "f1254a7630c2dc84e9f53aa0fb4e6841170d94dcbea954dd1d52f5580dea230c",
+                    "notes":  "• الحلقة حول رقم الطلبات تدور الآن دائرة كاملة ثابتة في مكانها وهو يعمل، مهما كان الرقم.",
+                    "bytes":  38127654,
+                    "sha256":  "6685fcedd35b85230e45bf3103ee12f7377f0e2d8577e9a9a8abda3c638fb2d6",
                     "signer":  "a84624c2e5ef0eb21360711dfbfe5710b4be874ef20668f53ed5779fdb57d9b2",
-                    "url":  "https://raw.githubusercontent.com/newcom0/ai-thinker-release-apps/refs/tags/staff-v0.65.0/staff-app-0.65.0.apk",
+                    "url":  "https://raw.githubusercontent.com/newcom0/ai-thinker-release-apps/refs/tags/staff-v0.65.1/staff-app-0.65.1.apk",
                     "requiredCode":  null
                 }
 }
